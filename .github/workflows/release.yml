@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 env:
-  GO_VERSION: "1.27.1"
+  GO_VERSION: "stable"
   TAILWIND_VERSION: "v4.2.4"
   TEMPL_VERSION: "v0.3.1001"
   ESBUILD_VERSION: "v0.28.2"
